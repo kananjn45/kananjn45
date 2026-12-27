@@ -55,16 +55,6 @@ I am a software developer and BCA student based in Delhi. I care deeply about bu
 - Relays AES-256 encrypted SOS signals automatically across hops using BLE 5.0 and Wi-Fi Direct.
 - **Tech Stack:** Android, BLE 5.0, Wi-Fi Direct, AES-256 Encryption, Offline Mesh Protocol
 
-### [Cognify — Adaptive Learning Companion for Kids](https://github.com/kananjn45/Cognify)
-> **Matrix Hackathon (April 2026)**
-- Adaptive educational companion for children with neurodivergent and developmental learning differences.
-- Monitors facial emotion cues with OpenCV, dynamically softening colors and slowing pacing when frustration is detected.
-- **Tech Stack:** React.js, Firebase, OpenCV, Python, REST APIs
-
-### [BingeBuddy — Synchronized Watch Party Platform](https://github.com/kananjn45/BingeBuddy)
-- Real-time collaborative platform allowing friends to watch synchronized YouTube streams with host controls and live chat.
-- **Tech Stack:** React.js, JavaScript (ES6+), Node.js, Express, Socket.IO, MongoDB
-
 ---
 
 ## Technical Toolkit
